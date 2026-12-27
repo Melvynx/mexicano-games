@@ -12,6 +12,7 @@
   "dependencies": {
     "@faker-js/faker": "^10.1.0",
     "@tailwindcss/vite": "^4.1.17",
+    "@toolwind/corner-shape": "0.0.8-3",
     "clsx": "^2.1.1",
     "lucide-react": "^0.554.0",
     "react": "^19.2.0",
